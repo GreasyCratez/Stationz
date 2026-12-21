@@ -1,0 +1,18 @@
+{
+  "name": "Stationz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Stnz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/stationz-arm32.so",
+  "file64": "VST/stationz-arm64.so",
+  "description": "Stationz: a ROM-playback synth in the style of a turn-of-the-century hardware sound module. Four ROM slots, 4-layer presets with key, velocity and real-time crossfades, 50 filter types, three six-stage envelopes and two LFOs per layer, 24 patch cords per layer and 12 per preset, two effect blocks (FX A: 44 reverbs and delays; FX B: 32 choruses, flangers, delays and distortions), an arpeggiator with 8 modes and 32 patterns, 16 real-time knobs on the Q-Links. Built-in original ROM (52 instruments, 24 presets); loads your own SoundFont 2 banks and WAV multisample folders from a 'Stationz ROMs' folder on any drive.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

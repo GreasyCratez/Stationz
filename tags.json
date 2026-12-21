@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "stationz",
+  "kind": "instrument",
+  "style": "sampler-rompler",
+  "family": "Synth",
+  "tags": [
+    "rompler",
+    "soundfont",
+    "arpeggiator",
+    "filter",
+    "mod-matrix",
+    "layers"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "sampler",
+    "stereo"
+  ],
+  "vst3": "Instrument|Sampler"
+}
