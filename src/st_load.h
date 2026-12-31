@@ -847,6 +847,8 @@ inline std::vector<BankEntry> findBanks(const std::string& pluginFolder)
             for (const ldr::DirItem& d : ds) if (d.isDir) roots.push_back(std::string(top) + "/" + d.name + "/Stationz ROMs");
     }
     roots.push_back(pluginFolder + "/Content/User");
+    roots.push_back(pluginFolder + "/Content/Banks");                    // the GreasyCratez standard place
+    roots.push_back(pluginFolder + "/Banks");
     std::vector<BankEntry> out;
     for (const std::string& r : roots)
     {

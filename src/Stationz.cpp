@@ -53,7 +53,7 @@ public:
         i.name = "Stationz";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('S', 't', 'n', 'z');   // == "uid" in plugin.json; never changes
-        i.version = 100;                                // 0.1.0
+        i.version = 1010;                               // 0.1.1
         i.isInstrument = true;
         i.numInputs = 0;
         i.numOutputs = 2;

@@ -24,7 +24,8 @@ reads (32-bit MPCs: the `armv7` zip; 64-bit MPCs: the `aarch64` zip; the `sdk` z
 
 ## Your ROMs
 
-Put banks in a folder named `Stationz ROMs` at the top of a USB drive or SD card (or in the plugin's `Content/User`):
+Put banks in a folder named `Stationz ROMs` at the top of a USB drive or SD card (or in `Content/Banks` inside the plugin folder; an update replaces that
+folder, so keep a copy):
 
 - **SoundFont 2** (`.sf2`): every preset becomes a Stationz preset, every instrument a layer instrument.
 - **WAV folders**: one folder = one instrument. A file's root note comes from its `smpl` chunk, or from a note name in
@@ -85,6 +86,7 @@ Beats mode and the sequencer, multitimbral parts, preset links, MIDI out, saving
 
 ## Changes
 
+* 0.1.1 (2026-12-31): also finds your banks in `Content/Banks` in the plugin folder. Tested on the MPC Key 61 (MPC OS 3.11.0.12).
 * 0.1.0 (2026-12-20): first public release.
 
 ## Build
